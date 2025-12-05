@@ -1,0 +1,28 @@
+
+https://www.instagram.com/1337_fx/
+
+https://www.facebook.com/1337fx/
+
+https://www.youtube.com/watch?v=m-SGJObDsqk
+
+Upload bootloader to brand new 328p using USBasp Slow Minicore setting,
+Only need to do it once to set fuses on new 328p,
+Main sketch doesn't use a bootloader so use USBasp Minicore setting from then on (it uploads faster),
+
+USBasp dongle needs latest firmware to upload bootloader,
+Google "usbasp firmware update"
+
+To install USBasp firmware upgrade I used a 2nd USBasp dongle
+
+To get the 20mm top jacks to fit inside a hammond 125b I had to drill out just under the enclosure screw holes
+
+Press & hold encoder button to save any changes to eprom, led will flash
+
+Press & hold preset switch during power up to reset algo settings to factory default, led will flash
+
+Press & hold Bypass switch during power up to change pedal startup to on or off
+
+Bypass switch has a press & hold feature to temporarily engage the effect
+
+Mute jumper, connect for mute, don't connect for no mute
+

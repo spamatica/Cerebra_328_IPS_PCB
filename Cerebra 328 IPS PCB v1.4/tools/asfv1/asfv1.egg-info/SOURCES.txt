@@ -1,0 +1,9 @@
+README.md
+asfv1.py
+setup.cfg
+setup.py
+asfv1.egg-info/PKG-INFO
+asfv1.egg-info/SOURCES.txt
+asfv1.egg-info/dependency_links.txt
+asfv1.egg-info/entry_points.txt
+asfv1.egg-info/top_level.txt
